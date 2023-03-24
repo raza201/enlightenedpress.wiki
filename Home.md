@@ -1,4 +1,4 @@
-**Welcome to the Introduction to Macro-Economics Wiki page!**
+![](https://1.bp.blogspot.com/-zyFmY9815dY/Tu7skjAzSAI/AAAAAAAAAHY/WaEzDNPEATc/s1600/diagram2.1.jpg)**Welcome to the Introduction to Macro-Economics Wiki page!**
 
  Here you will find a comprehensive overview of macroeconomics, including its definition, its components, and its key concepts.
 
